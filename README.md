@@ -28,7 +28,7 @@ The objective is to develop practical skills relevant to IT Support Engineer, He
 
 | Ticket ID | Incident | Status |
 |---|---|---|
-| INC-001 | Internet connectivity failure | Pending |
+| [INC-001](tickets/INC-001-network-connectivity.md) | Internet connectivity failure | Completed |
 | INC-002 | DNS resolution failure | Pending |
 | INC-003 | IP address and DHCP issues | Pending |
 | INC-004 | Microsoft Teams issues | Pending |
